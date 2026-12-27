@@ -1,0 +1,56 @@
+{
+  "name": "transcriptfeed",
+  "version": "0.1.0",
+  "description": "Official zero-dependency TypeScript & JavaScript SDK for TranscriptFeed — YouTube Transcript, RAG Chunking & Channel Monitor API",
+  "keywords": [
+    "transcriptfeed",
+    "youtube",
+    "youtube-transcript",
+    "youtube-captions",
+    "rag",
+    "whisper",
+    "stt",
+    "mcp",
+    "ai-agents",
+    "sdk"
+  ],
+  "license": "MIT",
+  "homepage": "https://transcriptfeed.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/transcriptfeed/transcriptfeed-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/transcriptfeed/transcriptfeed-js/issues"
+  },
+  "author": {
+    "name": "TranscriptFeed",
+    "url": "https://transcriptfeed.com"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test tests/client.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
