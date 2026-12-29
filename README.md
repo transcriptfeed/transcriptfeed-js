@@ -8,6 +8,7 @@ Built on native `fetch` for Node 18+, Bun, Deno, and Edge runtimes.
 - API Docs & OpenAPI 3.1: <https://transcriptfeed.com/docs>
 - Pricing: <https://transcriptfeed.com/pricing>
 - MCP Server Guide: <https://transcriptfeed.com/mcp-guide>
+- Dify Marketplace Plugin: <https://marketplace.dify.ai/plugin/transcriptfeed/transcriptfeed>
 
 > TranscriptFeed is an independent API service unaffiliated with Google LLC or YouTube.
 
@@ -59,7 +60,7 @@ console.log(transcript.title, transcript.chunks?.length, transcript.credits_char
 - `getComments()` — `GET /v1/youtube/comments` (`1 cr` live / `0.5 cr` cached; `0 cr` when disabled)
 - `listMonitors()`, `createMonitor()`, `getMonitor()`, `updateMonitor()`, `deleteMonitor()`, `testMonitor()`, `listMonitorDeliveries()`, `rotateMonitorSecret()` — `/v1/monitors` (Beta, `0.125 cr/poll`)
 
-Pass `authMode: "x-api-key"` to send `X-API-Key` instead of `Authorization: Bearer`. Pass `{ idempotencyKey, onResponseMeta, signal }` on any call.
+Pass `authMode: "x-api-key"` to authenticate with `X-API-Key` (the default is `Authorization: Bearer`). Pass `{ idempotencyKey, onResponseMeta, signal }` on any call.
 
 ## Error Handling
 
